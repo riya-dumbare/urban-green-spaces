@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>LeafLogic</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #f6fdfb;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #ccc;
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: bold;
+      text-decoration: none;
+      color: #000;
+    }
+
+    .navbar a {
+      margin-left: 1rem;
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+
+    .plant-guide {
+      padding: 2rem;
+    }
+
+    .heading {
+      text-align: center;
+      font-size: 2.5rem;
+    }
+
+    .subheading {
+      text-align: center;
+      font-size: 1.1rem;
+      margin-bottom: 2rem;
+      color: #555;
+    }
+
+    .guide-nav {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .guide-nav a {
+      text-decoration: none;
+      color: #28cb9f;
+      font-weight: bold;
+      padding: 0.5rem 1rem;
+      border: 2px solid #28cb9f;
+      border-radius: 5px;
+    }
+
+    .plant-section {
+      background-color: #f0fdf4;
+      padding: 3rem 2rem;
+      margin-bottom: 3rem;
+      border-radius: 10px;
+    }
+
+    .plant-section h2 {
+      font-size: 2.2rem;
+      color: #0a8b6a;
+      margin-bottom: 1.5rem;
+      text-align: center;
+    }
+
+    .plant-cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+    }
+
+    .card {
+      width: 240px;
+      padding: 1.2rem;
+      background-color: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      color: #28cb9f;
+      margin-top: 0.8rem;
+    }
+
+    .card p {
+      font-size: 1rem;
+      color: #444;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+  <a href="index.html" class="logo">Eco Flux <span style="color: #28cb9f;">.</span></a>
+  <nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="index.html#about">About</a>
+    <a href="GreenPlanner/index.html">Green Planner</a>
+    <a href="interactive-heatmap/index.html">Heat Map</a>
+    <a href="leaflogic.html">LeafLogic</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- LeafLogic Section -->
+<section class="plant-guide" id="plant-guide">
+  <h1 class="heading"><span>LeafLogic:</span> Smart Planting Guide</h1>
+  <p class="subheading">A beginner-friendly guide to selecting plants that cool cities and purify urban environments—tailored for indoor, outdoor, roadside, and soil types.</p>
+
+  <!-- Quick Nav -->
+  <div class="guide-nav">
+    <a href="#indoor">Indoor</a>
+    <a href="#outdoor">Outdoor</a>
+    <a href="#roadside">Roadside</a>
+    <a href="#soil">Soil & Region</a>
+  </div>
+
+  <!-- Indoor Plants -->
+<div class="plant-section" id="indoor">
+  <h2>🌿 Indoor Plants</h2>
+  <div class="plant-cards">
+    <div class="card">
+      <img src="media/leaflogic/SnakePlant.jpg" alt="Snake Plant">
+      <h3>Snake Plant</h3>
+      <p>Filters air, thrives in low light, minimal watering needed.</p>
+    </div>
+    <div class="card">
+      <img src="media/leaflogic/PeaceLily.jpg" alt="Peace Lily">
+      <h3>Peace Lily</h3>
+      <p>Purifies air, easy to grow indoors, blooms beautiful white flowers.</p>
+    </div>
+    <div class="card">
+      <img src="media/leaflogic/Areca.jpg" alt="Areca Palm">
+      <h3>Areca Palm</h3>
+      <p>Natural humidifier, pet safe, needs indirect sunlight.</p>
+    </div>
+    <div class="card">
+      <img src="media/LeafLogic/spider.jpg" alt="Spider Plant">
+      <h3>Spider Plant</h3>
+      <p>Low maintenance, excellent air purifier, safe for pets.</p>
+    </div>
+    <div class="card">
+      <img src="media/leaflogic/Zz-Plant.jpg" alt="ZZ Plant">
+      <h3>ZZ Plant</h3>
+      <p>Thrives in low light, drought-tolerant, very hardy indoor plant.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Outdoor Plants -->
+<div class="plant-section" id="outdoor">
+  <h2>🌻 Outdoor Plants</h2>
+  <div class="plant-cards">
+    <div class="card">
+      <img src="media/leaflogic/Neem.jpg" alt="Neem Tree">
+      <h3>Neem Tree</h3>
+      <p>Medicinal, pest-repellent, requires full sun.</p>
+    </div>
+    <div class="card">
+      <img src="media/leaflogic/hibiscus.jpg" alt="Hibiscus">
+      <h3>Hibiscus</h3>
+      <p>Bright flowers, attracts pollinators, loves sunshine.</p>
+    </div>
+    <div class="card">
+      <img src="media/leaflogic/tulsi.jpg" alt="Tulsi">
+      <h3>Tulsi</h3>
+      <p>Holy basil, antibacterial, sacred herb for outdoor pots.</p>
+    </div>
+    <div class="card">
+      <img src="media/leaflogic/marigold.jpg" alt="Marigold">
+      <h3>Marigold</h3>
+      <p>Bright flowers, pest repellent, ideal for gardens and borders.</p>
+    </div>
+    <div class="card">
+      <img src="media/leaflogic/money.jpg" alt="Money Plant">
+      <h3>Money Plant</h3>
+      <p>Climber, brings greenery to walls, easy to grow outdoors too.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Roadside Trees -->
+<div class="plant-section" id="roadside">
+  <h2>🌳 Roadside Trees</h2>
+  <div class="plant-cards">
+    <div class="card">
+      <img src="media/leaflogic/gulmohar.jpg" alt="Gulmohar">
+      <h3>Gulmohar</h3>
+      <p>Fast-growing, bright flowers, provides shade in summer.</p>
+    </div>
+    <div class="card">
+      <img src="media/leaflogic/raintree.webp" alt="Rain Tree">
+      <h3>Rain Tree</h3>
+      <p>Massive canopy, cools surrounding area, pollution-tolerant.</p>
+    </div>
+    <div class="card">
+      <img src="media/leaflogic/peepal.jpg" alt="Peepal Tree">
+      <h3>Peepal Tree</h3>
+      <p>High oxygen output, sacred, long-living roadside tree.</p>
+    </div>
+    <div class="card">
+      <img src="media/leaflogic/neem.jpg" alt="Neem Tree">
+      <h3>Neem Tree</h3>
+      <p>Hardy, pollution-absorbing, often planted along city roads.</p>
+    </div>
+    <div class="card">
+      <img src="media/leaflogic/ashoka.jpg" alt="Ashoka Tree">
+      <h3>Ashoka Tree</h3>
+      <p>Tall, narrow, ideal for urban roadsides and noise barriers.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Soil & Region -->
+<div class="plant-section" id="soil">
+  <h2>🌱 Plants by Soil Type & Climate</h2>
+  <div class="plant-cards">
+    <div class="card">
+      <img src="media/leaflogic/sandy.jpg" alt="Sandy Soil">
+      <h3>🌾 Sandy Soil</h3>
+      <p>Casuarina, Coconut, Date Palm — suited for dry, fast-draining areas.</p>
+    </div>
+    <div class="card">
+      <img src="media/leaflogic/clay.jpg" alt="Clay Soil">
+      <h3>🍌 Clay Soil</h3>
+      <p>Banana, Bamboo, Lotus — great for water-retentive heavy soils.</p>
+    </div>
+    <div class="card">
+      <img src="media/leaflogic/loamy,jpg.jpeg" alt="Loamy Soil">
+      <h3>🌿 Loamy Soil</h3>
+      <p>Vegetables, jasmine, roses — grow best in rich balanced soil.</p>
+    </div>
+    <div class="card">
+      <img src="media/leaflogic/hot.jpg" alt="Hot Dry">
+      <h3>🔥 Hot & Dry</h3>
+      <p>Aloe Vera, Bougainvillea, Cactus — ideal for low water zones.</p>
+    </div>
+    <div class="card">
+      <img src="media/leaflogic/tropical.jpg" alt="Tropical">
+      <h3>🌧️ Humid/Tropical</h3>
+      <p>Ferns, Monstera, Areca Palm — love moisture and warmth.</p>
+    </div>
+    <div class="card">
+      <img src="media/leaflogic/rocky.jpg" alt="Rocky Soil">
+      <h3>🪨 Rocky Soil</h3>
+      <p>Agave, Euphorbia, Lavender — survive with minimal soil and water.</p>
+    </div>
+    <div class="card">
+      <img src="media/leaflogic/snowy.jpg" alt="Cold Climate">
+      <h3>❄️ Cold Climate</h3>
+      <p>Pine, Juniper, Rhododendron — hardy and frost-tolerant plants.</p>
+    </div>
+  </div>
+</div>
+
+</section>
+
+</body>
+</html>
+
+
+
+
+
+

@@ -1,0 +1,119 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 1rem;
+  background: #cbcece;
+  color: #333;
+  line-height: 1.6;
+  font-size: 16px;
+}
+h2 {
+  text-align: center;
+  color: #2d853f;
+  margin-bottom: 2rem;
+}
+section {
+  background: #fff;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+h2 {
+  color: #2d853f;
+  margin-bottom: 1rem;
+}
+label, input, select, button {
+  display: block;
+  margin: 0.5rem 0;
+  font-size: 1rem;
+}
+.checkbox-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+.checkbox-group label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: #eafbea;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.checkbox-group label:hover {
+  background-color: #d7f2d7;
+}
+
+.checkbox-group input[type="checkbox"] {
+  transform: scale(1.2);
+}
+input[type="number"], select {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+button {
+  background: #2d853f;
+  color: white;
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #246e32;
+}
+.result {
+  margin-top: 1rem;
+  font-weight: bold;
+  color: #2d853f;
+}  
+.drag-area {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.draggable {
+  width: 100px;
+  height: 100px;
+  background: #b1e4b1;
+  border: 2px solid #4CAF50;
+  border-radius: 8px;
+  text-align: center;
+  line-height: 100px;
+  cursor: grab;
+  font-weight: bold;
+  user-select: none;
+}
+.dropzone {
+  flex: 1;
+  min-height: 200px;
+  border: 2px dashed #999;
+  border-radius: 6px;
+  background: #f9fff9;
+  display: flex;
+  flex-wrap: wrap;
+  padding: 1rem;
+}
+.dropzone em {
+  width: 100%;
+  text-align: center;
+  color: #aaa;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>5km Radius Heat Map</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+    }
+    #map {
+      height: 100%;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+
+<div id="map">Loading map...</div>
+
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<!-- Leaflet.heat plugin -->
+<script src="https://unpkg.com/leaflet.heat/dist/leaflet-heat.js"></script>
+
+<script>
+  const map = L.map('map').setView([20, 0], 2); // Dummy view to start
+
+  // Add OpenStreetMap tile layer
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; OpenStreetMap contributors'
+  }).addTo(map);
+
+  // Function to generate points within 5km radius of a lat/lng
+  function generatePointsInRadius(lat, lng, count = 30, radiusInKm = 5) {
+    const points = [];
+
+    for (let i = 0; i < count; i++) {
+      const angle = Math.random() * Math.PI * 2;
+      const distance = Math.random() * radiusInKm;
+
+      // Approximate calculation
+      const dx = distance * Math.cos(angle);
+      const dy = distance * Math.sin(angle);
+
+      // Convert km to degrees (approx)
+      const deltaLat = dy / 110.574;
+      const deltaLng = dx / (111.320 * Math.cos(lat * Math.PI / 180));
+
+      points.push([lat + deltaLat, lng + deltaLng, Math.random() * 0.7 + 0.3]); // intensity: 0.3 to 1
+    }
+
+    return points;
+  }
+
+  // Request user location
+  if (navigator.geolocation) {
+    navigator.geolocation.getCurrentPosition(
+      (position) => {
+        const lat = position.coords.latitude;
+        const lng = position.coords.longitude;
+
+        // Zoom in to user's location
+        map.setView([lat, lng], 14);
+
+        // Generate heat data in a 5 km radius
+        const localHeat = generatePointsInRadius(lat, lng, 30, 5);
+
+        // Create heat layer
+        L.heatLayer(localHeat, {
+          radius: 30,
+          blur: 20,
+          maxZoom: 16
+        }).addTo(map);
+
+        // Optional: Draw a visible circle for 5km radius
+        L.circle([lat, lng], {
+          radius: 2000, // 5 km in meters
+          color: 'red',
+          fill: false
+        }).addTo(map);
+
+        // Optional: Add a marker for the user's location
+        L.circleMarker([lat, lng], {
+          radius: 6,
+          color: 'blue',
+          fillColor: '#30f',
+          fillOpacity: 0.8
+        }).addTo(map).bindPopup("You are here").openPopup();
+      },
+      (error) => {
+        alert("Location access denied. Cannot show localized heatmap.");
+      }
+    );
+  } else {
+    alert("Geolocation is not supported in this browser.");
+  }
+</script>
+
+</body>
+</html>

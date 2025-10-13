@@ -1,0 +1,23 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #cbcece;
+}
+
+#map {
+  height: 90vh;
+  width: 100%;
+}
+
+.controls {
+  padding: 1rem;
+  background: #28cb9f;
+  color: #fff;
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+.controls input {
+  margin-right: 0.5rem;
+}

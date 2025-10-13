@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Green Plan Tools</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+
+    <header >
+  <input type="checkbox" id="toggler">
+  <label for="toggler" class="fas fa-bars"></label>
+  <a href="#" class="logo">Eco Flux <span style="color: #28cb9f;">.</span></a>
+  <nav class="navbar">
+    <a href="/index.html">home</a>
+    <a href="GreenPlanner/index.html">Green Planner</a>
+    <a href="\heatmap.html">Heat Map</a>
+    
+  </nav>
+  
+</header>
+
+<br><br><br><br><br><br><br>    
+  <section>
+  <h2>1️⃣ Green Plan Simulator</h2>
+
+  <label for="area">Select Area (in m²):</label>
+  <input type="number" id="area" placeholder="e.g. 200" />
+
+  <label>Select Green Elements:</label>
+  <div class="checkbox-group">
+  <label><input type="checkbox" value="Banana"> Banana 🌳</label>
+    <label><input type="checkbox" value="Tulsi"> Tulsi 🌿</label>
+    <label><input type="checkbox" value="Neem"> Neem 🌳</label>
+    <label><input type="checkbox" value="Mango"> Mango 🥭</label>
+    <label><input type="checkbox" value="Rose"> Rose 🌼</label>
+    <label><input type="checkbox" value="Hibiscus"> Hibiscus 🏠</label>
+    <label><input type="checkbox" value="Ashoka Tree"> Ashoka Tree 🏠</label>
+    <label><input type="checkbox" value="Gulmohar"> Gulmohar 🏠</label>
+    <label><input type="checkbox" value="Coconut"> Coconut 🏠</label>
+    <label><input type="checkbox" value="Amla"> Amla 🏠</label>
+    <label><input type="checkbox" value="Jackfruit"> Jackfruit 🏠</label>
+    <label><input type="checkbox" value="Bakul"> Bakul 🏠</label>
+    <label><input type="checkbox" value="Guava"> Guava 🏠</label>
+    <label><input type="checkbox" value="Papaya"> Papaya 🏠</label>
+    <label><input type="checkbox" value="Tamrind"> Tamrind 🏠</label>
+    <label><input type="checkbox" value="Fig"> Fig 🏠</label>
+    <label><input type="checkbox" value="Ashwagandha"> Ashwagandha 🏠</label>
+    <label><input type="checkbox" value="Lemon"> Lemon 🏠</label>
+    
+  </div>
+
+  <button onclick="simulatePlan()">Simulate</button>
+  <div class="result" id="simulatorResult"></div>
+</section>
+
+<!--
+  Gamified Green Planner 
+  <section>
+    <h2>2️⃣ Gamified Green Planner 🧩</h2>
+    <p>Drag green items into the planning zone below:</p>
+    <div class="drag-area">
+      <div>
+        <div class="draggable" draggable="true" ondragstart="drag(event)" id="tree">🌳 Tree</div>
+        <div class="draggable" draggable="true" ondragstart="drag(event)" id="garden">🌼 Garden</div>
+        <div class="draggable" draggable="true" ondragstart="drag(event)" id="roof">🏠 Rooftop</div>
+      </div>
+      <div id="dropzone" class="dropzone" ondragover="allowDrop(event)" ondrop="drop(event)">
+        <em>Drop here</em>
+      </div>
+    </div>
+    <button onclick="calculateCoolScore()">Calculate Cool Score</button>
+    <div class="result" id="coolScoreResult"></div>
+  </section>
+-->
+  <!-- Carbon & Temperature Calculator -->
+  <section>
+    <h2>2️⃣ Carbon & Temperature Calculator 🌡️</h2>
+    <label>Number of Trees:</label>
+    <input type="number" id="treeInput" placeholder="e.g. 5" />
+    <label>Green Rooftop Area (sq ft):</label>
+    <input type="number" id="roofArea" placeholder="e.g. 100" />
+    <button onclick="calculateCarbonImpact()">Calculate</button>
+    <div class="result" id="carbonResult"></div>
+  </section>
+
+  <div class="footer">
+  <div class="box-container">
+    <div class="box">
+      <h3>quick links</h3>
+      <a href="#">home</a>
+      <a href="#">about</a>
+      <a href="#">contact</a>
+    </div>
+    <div class="box">
+      <h3>extra links</h3>
+      <a href="#">my account</a>
+      <a href="#">learn about</a>
+      <a href="#">YouTube</a>
+    </div>
+    <div class="box">
+      <h3>locations</h3>
+      <a href="#">India</a>
+      <a href="#">USA</a>
+      <a href="#">Japane</a>
+      
+    </div>
+    <div class="box">
+      <h3>contact info</h3>
+      <a href="#">+91 1234567809</a>
+      <a href="#">reeyakdumbare@gmail.com</a>
+      <a href="#"> Pune, India - 412411</a>
+      <img src="images/payment.png" alt="">
+    </div>
+  </div>
+  <div class="credit"> created by <span> Ms. Riya Dumbare </span> | all rights reserved </div>
+</div>
+
+  <script src="script.js"></script>
+
+
+</body>
+</html>
