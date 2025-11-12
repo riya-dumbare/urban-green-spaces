@@ -1,112 +1,239 @@
-/* General Page Styling */
+/* 🌿 General Page Styling */
+:root {
+  --green: #28cb9f;
+  --dark-green: #1f9a75;
+  --light-green: #eaf8f3;
+  --text-dark: #333;
+  --text-light: #555;
+}
+
 body {
   font-family: 'Poppins', sans-serif;
-  background: #f3f8f4;
+  background: var(--light-green);
   margin: 0;
   padding: 0;
-  color: #333;
+  color: var(--text-dark);
 }
 
-/* Header */
 header {
-  background: #fff;
-  padding: 1rem 2rem;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  flex-wrap: wrap;
+  justify-content: space-between;
+
+  padding: 0.8rem 9%;  /* reduced height */
+  background: #ffffff;  /* white navbar */
+  box-shadow: 0 .3rem .8rem rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif; /* clean font like Green Planner */
 }
 
-.logo {
-  font-size: 1.6rem;
+/* Logo */
+header .logo {
+  font-size: 1.8rem;   /* slightly smaller */
   font-weight: bold;
-  text-decoration: none;
-  color: #333;
+  color: #555;         /* grey text */
+  letter-spacing: 1px;
+}
+
+/* Navbar links */
+.navbar {
+  display: flex;
+  gap: 2.5rem; /* increased space between links */
 }
 
 .navbar a {
-  margin: 0 1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #555; /* grey links */
   text-decoration: none;
-  color: #333;
-  font-weight: 500;
   transition: color 0.3s ease;
+  font-family: Arial, sans-serif;
 }
 
 .navbar a:hover,
 .navbar a.active {
-  color: #28cb9f;
+  color: #2d853f; /* green hover (same as planner) */
 }
 
-/* Intro Section */
+
+
+/* Fix overlay from hidden checkbox and label */
+#toggler {
+  display: none;
+}
+
+label[for="toggler"] {
+  display: none; /* hide hamburger menu on desktop */
+  position: relative;
+  z-index: 900;
+}
+
+/* Pushes the blog intro below the fixed header */
+.blog-intro {
+  margin-top: 8rem; /* Adjust if header is taller or shorter */
+}
+
+
+
+/* 🌿 Blog Intro Section */
 .blog-intro {
   text-align: center;
   padding: 4rem 2rem 2rem;
+  background: linear-gradient(180deg, #ffffff, #f2fbf7);
+  border-bottom: 2px solid rgba(0, 0, 0, 0.05);
 }
 
 .blog-intro h1 {
-  color: #2d853f;
-  font-size: 2.3rem;
-  margin-bottom: 0.8rem;
+  color: var(--dark-green);
+  font-size: 2.4rem;
+  margin-bottom: 0.6rem;
+  font-weight: 700;
 }
 
 .blog-intro p {
-  max-width: 700px;
+  max-width: 720px;
   margin: 0 auto;
-  color: #555;
+  color: var(--text-light);
+  font-size: 1.05rem;
+  line-height: 1.6;
 }
 
-/* Blog Grid Layout */
+/* 🌿 Blog Grid Layout */
 .blog-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
   gap: 2rem;
-  padding: 2rem;
+  padding: 3rem 2rem;
   max-width: 1200px;
   margin: 0 auto 3rem;
   justify-items: center;
 }
 
-/* Blog Card */
+/* 🌿 Blog Card */
 .blog-card {
   background: #fff;
-  border-radius: 12px;
+  border-radius: 20px;
   overflow: hidden;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   max-width: 360px;
-  opacity: 0; /* For animation start */
+  border: 1px solid rgba(0, 0, 0, 0.05);
 }
 
 .blog-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(40, 203, 159, 0.25);
 }
 
-.blog-card video {
+.blog-card video,
+.blog-card img {
   width: 100%;
-  height: 200px;
+  height: 220px;
   object-fit: cover;
   display: block;
 }
 
 .blog-card h3 {
   margin: 1rem;
-  color: #28cb9f;
-  font-size: 1.1rem;
+  color: var(--green);
+  font-size: 1.2rem;
+  font-weight: 600;
 }
 
 .blog-card p {
   margin: 0 1rem 1.5rem;
   font-size: 0.95rem;
-  color: #555;
+  color: var(--text-light);
+  line-height: 1.6;
 }
 
-/* Footer */
-footer {
-  background: #28cb9f;
-  color: white;
+/* 🌿 Footer */
+.footer {
+  background: #f6fdfb;
+  padding: 3rem 2rem;
+  border-top: 1px solid #ccc;
+}
+
+.footer .box-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: space-between;
+}
+
+.footer .box {
+  flex: 1 1 220px;
+}
+
+.footer .box h3 {
+  font-size: 1.5rem;
+  color: var(--dark-green);
+  margin-bottom: 1rem;
+}
+
+.footer .box a {
+  display: block;
+  color: #555;
+  font-size: 1rem;
+  text-decoration: none;
+  margin: 0.3rem 0;
+  transition: color 0.3s ease;
+}
+
+.footer .box a:hover {
+  color: var(--green);
+}
+
+.footer .credit {
   text-align: center;
-  padding: 1rem;
   margin-top: 2rem;
+  padding-top: 1rem;
+  font-size: 1rem;
+  color: #333;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.footer .credit span {
+  color: var(--green);
+  font-weight: bold;
+}
+
+/* 🌿 Phone Field */
+.phone-field {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0.7rem 0;
+}
+
+/* 🌿 Animation for blog cards (optional) */
+@keyframes fadeUp {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+.blog-card {
+  animation: fadeUp 0.6s ease forwards;
+}
+
+/* --- Fix for unclickable navbar links (header overlay issue) --- */
+header {
+  position: fixed;
+  z-index: 1000;
+}
+
+.navbar {
+  position: relative;
+  z-index: 1100;
+}
+
+.navbar a {
+  position: relative;
+  z-index: 1200;
+  cursor: pointer;
 }

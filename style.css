@@ -379,3 +379,20 @@ header .fa-bars {
   color: #333;
   margin-bottom: 0.8rem;
 }
+
+/* --- Fix for unclickable navbar links (header overlay issue) --- */
+header {
+  position: fixed;
+  z-index: 1000;
+}
+
+.navbar {
+  position: relative;
+  z-index: 1100;
+}
+
+.navbar a {
+  position: relative;
+  z-index: 1200;
+  cursor: pointer;
+}
